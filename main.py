@@ -35,7 +35,7 @@ def main():
         raise RuntimeError("no output directory: set MAKEFUN_OUTPUT_DIR or OUT_DIR")
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as f:
-        f.write(word + "\n")
+        f.write(word)
 
 
 if __name__ == "__main__":
